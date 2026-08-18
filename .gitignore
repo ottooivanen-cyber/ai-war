@@ -1,0 +1,39 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- Virtuaaliympäristöt ---
+.venv/
+.venv-1/
+venv/
+env/
+ENV/
+
+# --- Ympäristömuuttujat / salaisuudet (JOS niitä joskus lisätään) ---
+.env
+.env.*
+*.env
+secrets.json
+config_local.py
+
+# --- Evoluutioajojen tulokset (generoitua dataa, ei lähdekoodia) ---
+# Poista tämä rivi jos haluat versioida hall_of_fame-datan mukana repossa.
+hall_of_fame/
+
+# --- Editori / IDE ---
+.vscode/
+.idea/
+*.suo
+*.user
+
+# --- Käyttöjärjestelmän omat roskatiedostot ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Build / paketointi ---
+build/
+dist/
+*.egg-info/
